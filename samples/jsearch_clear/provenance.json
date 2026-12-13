@@ -1,0 +1,24 @@
+{
+  "run_id": "078a0ad1999f49918c6507dbaac315f0",
+  "original_request": "Customer Success Manager in Bengaluru, India",
+  "execution_source": "live multi-provider",
+  "status": "partial",
+  "provider_attribution": "JSearch by OpenWeb Ninja",
+  "provider_terms": "https://www.openwebninja.com/terms",
+  "retrievals": [
+    {
+      "query_id": "primary",
+      "source": "live jsearch",
+      "fetched": 10,
+      "status": "ok",
+      "retrieved_at": "2026-12-13T14:20:48.575125+00:00"
+    }
+  ],
+  "clarifications": [],
+  "limitations": [
+    "Live bounded single-page sample; not a market census.",
+    "Partial extraction due Gemini structured-output/provider errors.",
+    "No defensible compensation benchmark from these retrieved postings.",
+    "Only derived report content is included; no raw provider responses or descriptions."
+  ]
+}
