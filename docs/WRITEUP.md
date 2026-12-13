@@ -1,19 +1,35 @@
-# Talent Scout: implementation note
+# Talent Scout — Implementation Note
 
 ## Architecture
 
-Talent Scout uses one typed LangGraph `StateGraph` because the work has explicit stages, conditional decisions, and user pauses that should share one state. The state carries the original request, resolved scope, search plan, query history, provider artifacts, canonical postings, extraction results, errors, statistics, and final brief. Gemini resolves intent, prepares the plan, and selects real LangChain jobs tools. Python checks each tool call against the approved role, location, country, date window, and provider budget before HTTP. Tool messages carry short summaries; full responses travel as in-memory artifacts. Retrieval pages and up to two semantic expansions feed normalization and conservative vacancy deduplication.
+Talent Scout uses a typed LangGraph `StateGraph` to manage research as a sequence of explicit stages with conditional routing and user interaction.
 
-`Send` distributes new posting batches to extraction workers. Posting-keyed reducers preserve successful classifications when another worker fails, and every eligible posting receives either a classification or an explicit failed status. Gemini judges relevance and extracts skills; Python calculates `MarketStats`, including demand, employer shares, recency, skill frequencies, salary percentiles, and confidence. The final `MarketBrief` is Pydantic validated. Neon PostgreSQL stores the run, clarification and plan history, provider attempts, queries, permitted posting snapshots, extractions, statistics, and report. Evidence entries link computed metrics to posting identifiers. Quota reservations commit before HTTP, separately from later evidence transactions.
+Gemini handles intent resolution, search planning, tool selection, relevance classification and skill extraction. Python handles scope validation, provider budgets, deduplication and statistical calculations. This separation keeps the analytical results reproducible rather than relying on the model to calculate market statistics.
+
+Job postings are retrieved through model-bound LangChain tools, normalized into a common schema and deduplicated. LangGraph `Send` distributes new postings across extraction workers. The graph continues pagination and allows up to two search expansions when evidence is insufficient.
+
+The final market brief is validated using Pydantic and presented through Streamlit, JSON and Markdown. Neon PostgreSQL preserves research history, provider usage, evidence references and reports. API quota reservations are committed before external requests to maintain accurate usage accounting.
+
+For the complete system design and workflow diagrams, see [System Architecture](ARCHITECTURE.md).
 
 ## Human-in-the-loop
 
-A clear request goes directly to planning. When role, location, or another essential scope detail is ambiguous, the graph calls `interrupt()` with targeted questions. The UI or CLI submits the answer with `Command(resume=...)` using the same thread ID and in-memory checkpointer. A separate optional interrupt lets the user approve or edit the search title, location, country, and date window. Subsequent tool-call validation enforces the approved scope.
+Clear requests proceed directly to search planning. Ambiguous requests trigger `interrupt()` with targeted clarification questions. The application resumes the same graph thread using `Command(resume=...)` and an in-memory checkpointer.
 
-## Failure modes
+A second pause allows the user to approve or edit the proposed search plan before retrieval. Subsequent tool calls are validated against the approved scope and execution budget.
 
-JSearch supplied small pages and no dependable total match count. Headcount Labs authentication worked, but job searches timed out or returned HTTP 503, so its job tool stays disabled by default. Gemini has produced parser and provider errors during extraction; the sample reports retain partial status, failed counts, and low confidence. A shared 12-request-per-minute limiter addresses observed free-tier request frequency, but it cannot coordinate separate processes or guarantee model availability. Search results are a sample and may miss employers or vacancies. Advertised salaries often lack supported currency, pay-period, or disclosure evidence; the system leaves benchmarks unavailable rather than inferring them from magnitude. Hiring outlook reflects observed demand only, not candidate supply, applicant conversion, or time-to-hire. Pooling, batched PostgreSQL writes, extraction recovery, and richer report exports are implemented; complete live research at the preferred 200-posting target remains unverified.
+## Failure Modes
 
-## What's next
+Live testing exposed Gemini extraction failures, limited provider page sizes and incomplete salary disclosures. A shared 12-RPM rate limiter, bounded retries and smaller-batch recovery were introduced to improve reliability while preserving successful results.
 
-Improve extraction efficiency and description-quality checks so more relevant postings can be classified within Gemini limits. Test broader evidence coverage and reliable cross-source overlap when provider quotas allow. Restore Headcount only after its jobs endpoint responds consistently. Replace the in-memory checkpointer with a durable one for interrupted runs, coordinate model quotas across processes, and then prepare deployment with monitoring. Any public or commercial use of provider content should continue to follow the providers' and original publishers' rights and retention rules.
+Headcount Labs remains disabled by default because its jobs endpoint returned timeouts and HTTP 503 errors.
+
+When evidence is insufficient, the system retains available results, reports failed classifications and communicates confidence limitations. Salary benchmarks remain unavailable unless compensation observations are comparable. Hiring outlook is a demand-side assessment, not a measurement of candidate availability.
+
+The in-memory checkpointer and process-local rate limiter also limit recovery and coordination across application processes. Full-scale live research at the preferred 200-relevant-posting target remains unverified.
+
+## What's Next
+
+The immediate priorities are improving extraction efficiency, preserving hiring constraints more reliably and increasing usable compensation coverage.
+
+Further improvements include durable checkpointing, cross-process rate limiting, broader provider validation and monitored deployment. These would strengthen reliability without changing the core research architecture.
