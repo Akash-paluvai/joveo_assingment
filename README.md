@@ -76,3 +76,7 @@ Each folder has `brief.json`, `brief.md`, and `provenance.json`. Both are genuin
 ## Limits and trade-offs
 
 The shared in-process Gemini limiter caps calls at 12 per minute; a long run can take minutes, and separate CLI/UI processes do not share the limiter. Structured extraction can still fail, so coverage and failed counts matter. Adzuna's test plan has a persistent quota ledger and eight protected interview calls. JSearch may return only ten jobs per page and does not expose a reliable total market count. Headcount's job endpoint was unavailable during testing. Salary values need supported currency, pay period, provenance, and at least five comparable observations before a band is recommended; missing pay is never zero. Outlook is a demand-side proxy, not a measurement of candidate supply. The LangGraph checkpointer is in memory, so an interrupted thread cannot resume after a server restart; completed reports remain in Neon. Historical briefs cannot be fully reanalysed because raw descriptions are not stored.
+
+## System Architecture
+
+See [ARCHITECTURE.md](docs/ARCHITECTURE.md) for the complete system design, LangGraph workflow, evidence pipeline and persistence architecture.
