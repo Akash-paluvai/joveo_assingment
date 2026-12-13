@@ -1,0 +1,33 @@
+{
+  "run_id": "8efb3638b536452f92ed7de32bf1d9e4",
+  "original_request": "Need a Customer Success Manager",
+  "execution_source": "live multi-provider",
+  "status": "partial",
+  "provider_attribution": "JSearch by OpenWeb Ninja",
+  "provider_terms": "https://www.openwebninja.com/terms",
+  "retrievals": [
+    {
+      "query_id": "primary",
+      "source": "live jsearch",
+      "fetched": 10,
+      "status": "ok",
+      "retrieved_at": "2026-12-13T14:24:59.731496+00:00"
+    }
+  ],
+  "clarifications": [
+    {
+      "round": 1,
+      "questions": [
+        "What location or country is this role for?",
+        "Is there a required seniority level?"
+      ],
+      "answer": "New York, United States. No required seniority."
+    }
+  ],
+  "limitations": [
+    "Live bounded single-page sample; not a market census.",
+    "Partial extraction due Gemini structured-output/provider errors.",
+    "No defensible compensation benchmark from these retrieved postings.",
+    "Only derived report content is included; no raw provider responses or descriptions."
+  ]
+}

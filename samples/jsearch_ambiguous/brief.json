@@ -1,0 +1,460 @@
+{
+  "status": "partial",
+  "summary": "Provider-reported primary-query matches: unavailable. 2 of 3 assessed unique sampled postings were confirmed relevant.",
+  "demand": {
+    "text": "2 confirmed relevant postings among 3 assessed; provider query count unknown.",
+    "confidence": "Low",
+    "supporting_count": 3,
+    "evidence_ids": [
+      "demand.relevant",
+      "demand.primary_query_count"
+    ]
+  },
+  "compensation": {
+    "text": "Salary bounds were disclosed in 0 of 2 confirmed relevant postings; 0 were comparable. Comparable employer-disclosed salary is unavailable because pay periods or other comparability conditions were unverified. A salary recommendation cannot be justified.",
+    "confidence": "Low",
+    "supporting_count": 0,
+    "evidence_ids": [
+      "compensation.median"
+    ]
+  },
+  "skills": {
+    "text": "Observed snippet mentions among 2 relevant postings: Account Management (1), Agentic AI (1), AI Adoption (1), AI tools (1), Analytical Approach (1)",
+    "confidence": "Low",
+    "supporting_count": 2,
+    "evidence_ids": [
+      "skills.Account Management",
+      "skills.Agentic AI",
+      "skills.AI Adoption",
+      "skills.AI tools",
+      "skills.Analytical Approach"
+    ]
+  },
+  "recommended_title": "Customer Success Manager",
+  "recommended_salary_band": null,
+  "recommended_jd_skills": [
+    "Account Management",
+    "Agentic AI",
+    "AI Adoption",
+    "AI tools",
+    "Analytical Approach"
+  ],
+  "outlook": "Competitive",
+  "outlook_reason": "Insufficient evidence to establish hiring difficulty; category is provisional.",
+  "stats": {
+    "demand": {
+      "primary_query_count": null,
+      "query_counts": {
+        "jsearch:primary:p1": null
+      },
+      "provider_counts": {
+        "jsearch": null
+      },
+      "source_contributions": {
+        "jsearch": 10
+      },
+      "cross_provider_overlap": 0,
+      "retrieved": 10,
+      "unique": 10,
+      "filtered": 0,
+      "assessed": 3,
+      "relevant": 2,
+      "irrelevant": 0,
+      "uncertain": 1,
+      "failed": 7,
+      "distinct_employers": 2,
+      "top_employers": [
+        [
+          "SAP Careers",
+          1
+        ],
+        [
+          "The Nielsen Company",
+          1
+        ]
+      ],
+      "top_employer_shares": {
+        "SAP Careers": 0.5,
+        "The Nielsen Company": 0.5
+      },
+      "recency": {
+        "0-7 days": 2
+      },
+      "missing_posted_dates": 0,
+      "classification_coverage": 0.3,
+      "confirmed_relevance_rate": 0.6666666666666666
+    },
+    "compensation": {
+      "currency": "USD",
+      "period": "year",
+      "median": null,
+      "p25": null,
+      "p75": null,
+      "disclosed": 0,
+      "predicted": 0,
+      "unknown_origin": 0,
+      "missing": 2,
+      "usable": 0,
+      "disclosed_coverage": 0.0,
+      "usable_coverage": 0.0,
+      "exclusions": {}
+    },
+    "skills": {
+      "analysed_relevant": 2,
+      "counts": {
+        "Account Management": 1,
+        "Agentic AI": 1,
+        "AI Adoption": 1,
+        "AI tools": 1,
+        "Analytical Approach": 1,
+        "Analytical thinking": 1,
+        "Audience Measurement": 1,
+        "Audio experience": 1,
+        "Business Acumen": 1,
+        "Business Processes": 1,
+        "Communication Skills": 1,
+        "Consulting": 1,
+        "Context Engineering": 1,
+        "Customer Retention": 1,
+        "Customer Success Management": 1,
+        "Salesforce": 1
+      },
+      "percentages": {
+        "Account Management": 0.5,
+        "Agentic AI": 0.5,
+        "AI Adoption": 0.5,
+        "AI tools": 0.5,
+        "Analytical Approach": 0.5,
+        "Analytical thinking": 0.5,
+        "Audience Measurement": 0.5,
+        "Audio experience": 0.5,
+        "Business Acumen": 0.5,
+        "Business Processes": 0.5,
+        "Communication Skills": 0.5,
+        "Consulting": 0.5,
+        "Context Engineering": 0.5,
+        "Customer Retention": 0.5,
+        "Customer Success Management": 0.5,
+        "Salesforce": 0.5
+      },
+      "missing_description": 0
+    },
+    "outlook": "Competitive",
+    "outlook_reason": "Insufficient evidence to establish hiring difficulty; category is provisional.",
+    "outlook_confidence": "Low",
+    "evidence": {
+      "demand.primary_query_count": {
+        "value": null,
+        "unit": "provider matches",
+        "numerator": null,
+        "denominator": null,
+        "observations": 0,
+        "posting_ids": [],
+        "query_id": "primary",
+        "confidence": "Low",
+        "limitations": [
+          "Search result count is a provider query observation, not a vacancy census."
+        ]
+      },
+      "demand.relevant": {
+        "value": 2,
+        "unit": "postings",
+        "numerator": 2,
+        "denominator": 3,
+        "observations": 3,
+        "posting_ids": [
+          "jsearch:cFJfNExid243emVBci1FaEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVlJpZFhWUFVrWlVNalpTUkVoTGFYUTVXRzVPVlZOSFJHVTViWFl5Wm1GWlprOUViVU42TVhCT1kwNVJPVnBuUzBkSU1VaFhWek5GWVhWQk1qY3hMV3c1V1V3MWQwNW1lVVJ2U2tad1JsUlBNRFZLT1daNFUxOUhYMWczU1dReE5FaFVZelJaVUhsSE1uZElialYxZGxSTGRFVjBaVmhKU1U1WlppMTJNR1pJYVVORVNIZ1NGM1ZoYjJWaE9WYzRUM0ZtUW10UVNWQXRZbEJqTFVGbkdpSkJTRTR3UlRkSWNuY3RSSFZyTm00M1VFVm5VbGhNVTJwMlVEZzNSMk5UTjFWbjoyM2NkZjQyMg",
+          "jsearch:czljQ2VicGZqRXV1Y3BZTEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXamhYWlc5RmNVRklSalJHTmxKaFMyUnZSaTFZZFV0WU5YTXpWbU5UYjFoWlZYZHJTWGwwV1ZjMWIwdHdWVGhpYjFRM1gyNUhYMDB5VkhCMmMzbzRiMGhRUVhKUWFIUkxWMmRxU1hCU2JqVkdWV3h0WkRoNmEwMVZhR1pXUlZkVlJtNHdZMEZCYjFCVFVVeENhMDltVTJkUFRIaFRVR3hUVFcwMlExOXNNVlJwZEd4ak5YSVNGM1ZoYjJWaE9WYzRUM0ZtUW10UVNWQXRZbEJqTFVGbkdpSkJTRTR3UlRkRk15MU9WVXhVUkVaeU1UZDVXWGhZZWtkRFZsRk1UMXBHVm10bjozNWFiZjc1NQ"
+        ],
+        "query_id": null,
+        "confidence": "Low",
+        "limitations": []
+      },
+      "compensation.median": {
+        "value": null,
+        "unit": "USD per year",
+        "numerator": null,
+        "denominator": null,
+        "observations": 0,
+        "posting_ids": [],
+        "query_id": null,
+        "confidence": "Low",
+        "limitations": [
+          "Only comparable employer-disclosed two-sided ranges are included."
+        ]
+      },
+      "demand.distinct_employers": {
+        "value": 2,
+        "unit": "identifiable employers",
+        "numerator": null,
+        "denominator": null,
+        "observations": 2,
+        "posting_ids": [
+          "jsearch:cFJfNExid243emVBci1FaEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVlJpZFhWUFVrWlVNalpTUkVoTGFYUTVXRzVPVlZOSFJHVTViWFl5Wm1GWlprOUViVU42TVhCT1kwNVJPVnBuUzBkSU1VaFhWek5GWVhWQk1qY3hMV3c1V1V3MWQwNW1lVVJ2U2tad1JsUlBNRFZLT1daNFUxOUhYMWczU1dReE5FaFVZelJaVUhsSE1uZElialYxZGxSTGRFVjBaVmhKU1U1WlppMTJNR1pJYVVORVNIZ1NGM1ZoYjJWaE9WYzRUM0ZtUW10UVNWQXRZbEJqTFVGbkdpSkJTRTR3UlRkSWNuY3RSSFZyTm00M1VFVm5VbGhNVTJwMlVEZzNSMk5UTjFWbjoyM2NkZjQyMg",
+          "jsearch:czljQ2VicGZqRXV1Y3BZTEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXamhYWlc5RmNVRklSalJHTmxKaFMyUnZSaTFZZFV0WU5YTXpWbU5UYjFoWlZYZHJTWGwwV1ZjMWIwdHdWVGhpYjFRM1gyNUhYMDB5VkhCMmMzbzRiMGhRUVhKUWFIUkxWMmRxU1hCU2JqVkdWV3h0WkRoNmEwMVZhR1pXUlZkVlJtNHdZMEZCYjFCVFVVeENhMDltVTJkUFRIaFRVR3hUVFcwMlExOXNNVlJwZEd4ak5YSVNGM1ZoYjJWaE9WYzRUM0ZtUW10UVNWQXRZbEJqTFVGbkdpSkJTRTR3UlRkRk15MU9WVXhVUkVaeU1UZDVXWGhZZWtkRFZsRk1UMXBHVm10bjozNWFiZjc1NQ"
+        ],
+        "query_id": null,
+        "confidence": "Low",
+        "limitations": [
+          "Employer names may have aliases; unidentified employers are excluded."
+        ]
+      },
+      "skills.Account Management": {
+        "value": 1,
+        "unit": "snippet mentions",
+        "numerator": 1,
+        "denominator": 2,
+        "observations": 2,
+        "posting_ids": [
+          "jsearch:cFJfNExid243emVBci1FaEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVlJpZFhWUFVrWlVNalpTUkVoTGFYUTVXRzVPVlZOSFJHVTViWFl5Wm1GWlprOUViVU42TVhCT1kwNVJPVnBuUzBkSU1VaFhWek5GWVhWQk1qY3hMV3c1V1V3MWQwNW1lVVJ2U2tad1JsUlBNRFZLT1daNFUxOUhYMWczU1dReE5FaFVZelJaVUhsSE1uZElialYxZGxSTGRFVjBaVmhKU1U1WlppMTJNR1pJYVVORVNIZ1NGM1ZoYjJWaE9WYzRUM0ZtUW10UVNWQXRZbEJqTFVGbkdpSkJTRTR3UlRkSWNuY3RSSFZyTm00M1VFVm5VbGhNVTJwMlVEZzNSMk5UTjFWbjoyM2NkZjQyMg"
+        ],
+        "query_id": null,
+        "confidence": "Low",
+        "limitations": [
+          "Snippet mentions may miss skills in the full advertisement."
+        ]
+      },
+      "skills.Agentic AI": {
+        "value": 1,
+        "unit": "snippet mentions",
+        "numerator": 1,
+        "denominator": 2,
+        "observations": 2,
+        "posting_ids": [
+          "jsearch:cFJfNExid243emVBci1FaEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVlJpZFhWUFVrWlVNalpTUkVoTGFYUTVXRzVPVlZOSFJHVTViWFl5Wm1GWlprOUViVU42TVhCT1kwNVJPVnBuUzBkSU1VaFhWek5GWVhWQk1qY3hMV3c1V1V3MWQwNW1lVVJ2U2tad1JsUlBNRFZLT1daNFUxOUhYMWczU1dReE5FaFVZelJaVUhsSE1uZElialYxZGxSTGRFVjBaVmhKU1U1WlppMTJNR1pJYVVORVNIZ1NGM1ZoYjJWaE9WYzRUM0ZtUW10UVNWQXRZbEJqTFVGbkdpSkJTRTR3UlRkSWNuY3RSSFZyTm00M1VFVm5VbGhNVTJwMlVEZzNSMk5UTjFWbjoyM2NkZjQyMg"
+        ],
+        "query_id": null,
+        "confidence": "Low",
+        "limitations": [
+          "Snippet mentions may miss skills in the full advertisement."
+        ]
+      },
+      "skills.AI Adoption": {
+        "value": 1,
+        "unit": "snippet mentions",
+        "numerator": 1,
+        "denominator": 2,
+        "observations": 2,
+        "posting_ids": [
+          "jsearch:cFJfNExid243emVBci1FaEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVlJpZFhWUFVrWlVNalpTUkVoTGFYUTVXRzVPVlZOSFJHVTViWFl5Wm1GWlprOUViVU42TVhCT1kwNVJPVnBuUzBkSU1VaFhWek5GWVhWQk1qY3hMV3c1V1V3MWQwNW1lVVJ2U2tad1JsUlBNRFZLT1daNFUxOUhYMWczU1dReE5FaFVZelJaVUhsSE1uZElialYxZGxSTGRFVjBaVmhKU1U1WlppMTJNR1pJYVVORVNIZ1NGM1ZoYjJWaE9WYzRUM0ZtUW10UVNWQXRZbEJqTFVGbkdpSkJTRTR3UlRkSWNuY3RSSFZyTm00M1VFVm5VbGhNVTJwMlVEZzNSMk5UTjFWbjoyM2NkZjQyMg"
+        ],
+        "query_id": null,
+        "confidence": "Low",
+        "limitations": [
+          "Snippet mentions may miss skills in the full advertisement."
+        ]
+      },
+      "skills.AI tools": {
+        "value": 1,
+        "unit": "snippet mentions",
+        "numerator": 1,
+        "denominator": 2,
+        "observations": 2,
+        "posting_ids": [
+          "jsearch:cFJfNExid243emVBci1FaEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVlJpZFhWUFVrWlVNalpTUkVoTGFYUTVXRzVPVlZOSFJHVTViWFl5Wm1GWlprOUViVU42TVhCT1kwNVJPVnBuUzBkSU1VaFhWek5GWVhWQk1qY3hMV3c1V1V3MWQwNW1lVVJ2U2tad1JsUlBNRFZLT1daNFUxOUhYMWczU1dReE5FaFVZelJaVUhsSE1uZElialYxZGxSTGRFVjBaVmhKU1U1WlppMTJNR1pJYVVORVNIZ1NGM1ZoYjJWaE9WYzRUM0ZtUW10UVNWQXRZbEJqTFVGbkdpSkJTRTR3UlRkSWNuY3RSSFZyTm00M1VFVm5VbGhNVTJwMlVEZzNSMk5UTjFWbjoyM2NkZjQyMg"
+        ],
+        "query_id": null,
+        "confidence": "Low",
+        "limitations": [
+          "Snippet mentions may miss skills in the full advertisement."
+        ]
+      },
+      "skills.Analytical Approach": {
+        "value": 1,
+        "unit": "snippet mentions",
+        "numerator": 1,
+        "denominator": 2,
+        "observations": 2,
+        "posting_ids": [
+          "jsearch:cFJfNExid243emVBci1FaEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVlJpZFhWUFVrWlVNalpTUkVoTGFYUTVXRzVPVlZOSFJHVTViWFl5Wm1GWlprOUViVU42TVhCT1kwNVJPVnBuUzBkSU1VaFhWek5GWVhWQk1qY3hMV3c1V1V3MWQwNW1lVVJ2U2tad1JsUlBNRFZLT1daNFUxOUhYMWczU1dReE5FaFVZelJaVUhsSE1uZElialYxZGxSTGRFVjBaVmhKU1U1WlppMTJNR1pJYVVORVNIZ1NGM1ZoYjJWaE9WYzRUM0ZtUW10UVNWQXRZbEJqTFVGbkdpSkJTRTR3UlRkSWNuY3RSSFZyTm00M1VFVm5VbGhNVTJwMlVEZzNSMk5UTjFWbjoyM2NkZjQyMg"
+        ],
+        "query_id": null,
+        "confidence": "Low",
+        "limitations": [
+          "Snippet mentions may miss skills in the full advertisement."
+        ]
+      },
+      "skills.Analytical thinking": {
+        "value": 1,
+        "unit": "snippet mentions",
+        "numerator": 1,
+        "denominator": 2,
+        "observations": 2,
+        "posting_ids": [
+          "jsearch:czljQ2VicGZqRXV1Y3BZTEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXamhYWlc5RmNVRklSalJHTmxKaFMyUnZSaTFZZFV0WU5YTXpWbU5UYjFoWlZYZHJTWGwwV1ZjMWIwdHdWVGhpYjFRM1gyNUhYMDB5VkhCMmMzbzRiMGhRUVhKUWFIUkxWMmRxU1hCU2JqVkdWV3h0WkRoNmEwMVZhR1pXUlZkVlJtNHdZMEZCYjFCVFVVeENhMDltVTJkUFRIaFRVR3hUVFcwMlExOXNNVlJwZEd4ak5YSVNGM1ZoYjJWaE9WYzRUM0ZtUW10UVNWQXRZbEJqTFVGbkdpSkJTRTR3UlRkRk15MU9WVXhVUkVaeU1UZDVXWGhZZWtkRFZsRk1UMXBHVm10bjozNWFiZjc1NQ"
+        ],
+        "query_id": null,
+        "confidence": "Low",
+        "limitations": [
+          "Snippet mentions may miss skills in the full advertisement."
+        ]
+      },
+      "skills.Audience Measurement": {
+        "value": 1,
+        "unit": "snippet mentions",
+        "numerator": 1,
+        "denominator": 2,
+        "observations": 2,
+        "posting_ids": [
+          "jsearch:czljQ2VicGZqRXV1Y3BZTEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXamhYWlc5RmNVRklSalJHTmxKaFMyUnZSaTFZZFV0WU5YTXpWbU5UYjFoWlZYZHJTWGwwV1ZjMWIwdHdWVGhpYjFRM1gyNUhYMDB5VkhCMmMzbzRiMGhRUVhKUWFIUkxWMmRxU1hCU2JqVkdWV3h0WkRoNmEwMVZhR1pXUlZkVlJtNHdZMEZCYjFCVFVVeENhMDltVTJkUFRIaFRVR3hUVFcwMlExOXNNVlJwZEd4ak5YSVNGM1ZoYjJWaE9WYzRUM0ZtUW10UVNWQXRZbEJqTFVGbkdpSkJTRTR3UlRkRk15MU9WVXhVUkVaeU1UZDVXWGhZZWtkRFZsRk1UMXBHVm10bjozNWFiZjc1NQ"
+        ],
+        "query_id": null,
+        "confidence": "Low",
+        "limitations": [
+          "Snippet mentions may miss skills in the full advertisement."
+        ]
+      },
+      "skills.Audio experience": {
+        "value": 1,
+        "unit": "snippet mentions",
+        "numerator": 1,
+        "denominator": 2,
+        "observations": 2,
+        "posting_ids": [
+          "jsearch:czljQ2VicGZqRXV1Y3BZTEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXamhYWlc5RmNVRklSalJHTmxKaFMyUnZSaTFZZFV0WU5YTXpWbU5UYjFoWlZYZHJTWGwwV1ZjMWIwdHdWVGhpYjFRM1gyNUhYMDB5VkhCMmMzbzRiMGhRUVhKUWFIUkxWMmRxU1hCU2JqVkdWV3h0WkRoNmEwMVZhR1pXUlZkVlJtNHdZMEZCYjFCVFVVeENhMDltVTJkUFRIaFRVR3hUVFcwMlExOXNNVlJwZEd4ak5YSVNGM1ZoYjJWaE9WYzRUM0ZtUW10UVNWQXRZbEJqTFVGbkdpSkJTRTR3UlRkRk15MU9WVXhVUkVaeU1UZDVXWGhZZWtkRFZsRk1UMXBHVm10bjozNWFiZjc1NQ"
+        ],
+        "query_id": null,
+        "confidence": "Low",
+        "limitations": [
+          "Snippet mentions may miss skills in the full advertisement."
+        ]
+      },
+      "skills.Business Acumen": {
+        "value": 1,
+        "unit": "snippet mentions",
+        "numerator": 1,
+        "denominator": 2,
+        "observations": 2,
+        "posting_ids": [
+          "jsearch:cFJfNExid243emVBci1FaEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVlJpZFhWUFVrWlVNalpTUkVoTGFYUTVXRzVPVlZOSFJHVTViWFl5Wm1GWlprOUViVU42TVhCT1kwNVJPVnBuUzBkSU1VaFhWek5GWVhWQk1qY3hMV3c1V1V3MWQwNW1lVVJ2U2tad1JsUlBNRFZLT1daNFUxOUhYMWczU1dReE5FaFVZelJaVUhsSE1uZElialYxZGxSTGRFVjBaVmhKU1U1WlppMTJNR1pJYVVORVNIZ1NGM1ZoYjJWaE9WYzRUM0ZtUW10UVNWQXRZbEJqTFVGbkdpSkJTRTR3UlRkSWNuY3RSSFZyTm00M1VFVm5VbGhNVTJwMlVEZzNSMk5UTjFWbjoyM2NkZjQyMg"
+        ],
+        "query_id": null,
+        "confidence": "Low",
+        "limitations": [
+          "Snippet mentions may miss skills in the full advertisement."
+        ]
+      },
+      "skills.Business Processes": {
+        "value": 1,
+        "unit": "snippet mentions",
+        "numerator": 1,
+        "denominator": 2,
+        "observations": 2,
+        "posting_ids": [
+          "jsearch:cFJfNExid243emVBci1FaEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVlJpZFhWUFVrWlVNalpTUkVoTGFYUTVXRzVPVlZOSFJHVTViWFl5Wm1GWlprOUViVU42TVhCT1kwNVJPVnBuUzBkSU1VaFhWek5GWVhWQk1qY3hMV3c1V1V3MWQwNW1lVVJ2U2tad1JsUlBNRFZLT1daNFUxOUhYMWczU1dReE5FaFVZelJaVUhsSE1uZElialYxZGxSTGRFVjBaVmhKU1U1WlppMTJNR1pJYVVORVNIZ1NGM1ZoYjJWaE9WYzRUM0ZtUW10UVNWQXRZbEJqTFVGbkdpSkJTRTR3UlRkSWNuY3RSSFZyTm00M1VFVm5VbGhNVTJwMlVEZzNSMk5UTjFWbjoyM2NkZjQyMg"
+        ],
+        "query_id": null,
+        "confidence": "Low",
+        "limitations": [
+          "Snippet mentions may miss skills in the full advertisement."
+        ]
+      },
+      "skills.Communication Skills": {
+        "value": 1,
+        "unit": "snippet mentions",
+        "numerator": 1,
+        "denominator": 2,
+        "observations": 2,
+        "posting_ids": [
+          "jsearch:cFJfNExid243emVBci1FaEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVlJpZFhWUFVrWlVNalpTUkVoTGFYUTVXRzVPVlZOSFJHVTViWFl5Wm1GWlprOUViVU42TVhCT1kwNVJPVnBuUzBkSU1VaFhWek5GWVhWQk1qY3hMV3c1V1V3MWQwNW1lVVJ2U2tad1JsUlBNRFZLT1daNFUxOUhYMWczU1dReE5FaFVZelJaVUhsSE1uZElialYxZGxSTGRFVjBaVmhKU1U1WlppMTJNR1pJYVVORVNIZ1NGM1ZoYjJWaE9WYzRUM0ZtUW10UVNWQXRZbEJqTFVGbkdpSkJTRTR3UlRkSWNuY3RSSFZyTm00M1VFVm5VbGhNVTJwMlVEZzNSMk5UTjFWbjoyM2NkZjQyMg"
+        ],
+        "query_id": null,
+        "confidence": "Low",
+        "limitations": [
+          "Snippet mentions may miss skills in the full advertisement."
+        ]
+      },
+      "skills.Consulting": {
+        "value": 1,
+        "unit": "snippet mentions",
+        "numerator": 1,
+        "denominator": 2,
+        "observations": 2,
+        "posting_ids": [
+          "jsearch:cFJfNExid243emVBci1FaEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVlJpZFhWUFVrWlVNalpTUkVoTGFYUTVXRzVPVlZOSFJHVTViWFl5Wm1GWlprOUViVU42TVhCT1kwNVJPVnBuUzBkSU1VaFhWek5GWVhWQk1qY3hMV3c1V1V3MWQwNW1lVVJ2U2tad1JsUlBNRFZLT1daNFUxOUhYMWczU1dReE5FaFVZelJaVUhsSE1uZElialYxZGxSTGRFVjBaVmhKU1U1WlppMTJNR1pJYVVORVNIZ1NGM1ZoYjJWaE9WYzRUM0ZtUW10UVNWQXRZbEJqTFVGbkdpSkJTRTR3UlRkSWNuY3RSSFZyTm00M1VFVm5VbGhNVTJwMlVEZzNSMk5UTjFWbjoyM2NkZjQyMg"
+        ],
+        "query_id": null,
+        "confidence": "Low",
+        "limitations": [
+          "Snippet mentions may miss skills in the full advertisement."
+        ]
+      },
+      "skills.Context Engineering": {
+        "value": 1,
+        "unit": "snippet mentions",
+        "numerator": 1,
+        "denominator": 2,
+        "observations": 2,
+        "posting_ids": [
+          "jsearch:cFJfNExid243emVBci1FaEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVlJpZFhWUFVrWlVNalpTUkVoTGFYUTVXRzVPVlZOSFJHVTViWFl5Wm1GWlprOUViVU42TVhCT1kwNVJPVnBuUzBkSU1VaFhWek5GWVhWQk1qY3hMV3c1V1V3MWQwNW1lVVJ2U2tad1JsUlBNRFZLT1daNFUxOUhYMWczU1dReE5FaFVZelJaVUhsSE1uZElialYxZGxSTGRFVjBaVmhKU1U1WlppMTJNR1pJYVVORVNIZ1NGM1ZoYjJWaE9WYzRUM0ZtUW10UVNWQXRZbEJqTFVGbkdpSkJTRTR3UlRkSWNuY3RSSFZyTm00M1VFVm5VbGhNVTJwMlVEZzNSMk5UTjFWbjoyM2NkZjQyMg"
+        ],
+        "query_id": null,
+        "confidence": "Low",
+        "limitations": [
+          "Snippet mentions may miss skills in the full advertisement."
+        ]
+      },
+      "skills.Customer Retention": {
+        "value": 1,
+        "unit": "snippet mentions",
+        "numerator": 1,
+        "denominator": 2,
+        "observations": 2,
+        "posting_ids": [
+          "jsearch:cFJfNExid243emVBci1FaEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVlJpZFhWUFVrWlVNalpTUkVoTGFYUTVXRzVPVlZOSFJHVTViWFl5Wm1GWlprOUViVU42TVhCT1kwNVJPVnBuUzBkSU1VaFhWek5GWVhWQk1qY3hMV3c1V1V3MWQwNW1lVVJ2U2tad1JsUlBNRFZLT1daNFUxOUhYMWczU1dReE5FaFVZelJaVUhsSE1uZElialYxZGxSTGRFVjBaVmhKU1U1WlppMTJNR1pJYVVORVNIZ1NGM1ZoYjJWaE9WYzRUM0ZtUW10UVNWQXRZbEJqTFVGbkdpSkJTRTR3UlRkSWNuY3RSSFZyTm00M1VFVm5VbGhNVTJwMlVEZzNSMk5UTjFWbjoyM2NkZjQyMg"
+        ],
+        "query_id": null,
+        "confidence": "Low",
+        "limitations": [
+          "Snippet mentions may miss skills in the full advertisement."
+        ]
+      },
+      "skills.Customer Success Management": {
+        "value": 1,
+        "unit": "snippet mentions",
+        "numerator": 1,
+        "denominator": 2,
+        "observations": 2,
+        "posting_ids": [
+          "jsearch:cFJfNExid243emVBci1FaEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVlJpZFhWUFVrWlVNalpTUkVoTGFYUTVXRzVPVlZOSFJHVTViWFl5Wm1GWlprOUViVU42TVhCT1kwNVJPVnBuUzBkSU1VaFhWek5GWVhWQk1qY3hMV3c1V1V3MWQwNW1lVVJ2U2tad1JsUlBNRFZLT1daNFUxOUhYMWczU1dReE5FaFVZelJaVUhsSE1uZElialYxZGxSTGRFVjBaVmhKU1U1WlppMTJNR1pJYVVORVNIZ1NGM1ZoYjJWaE9WYzRUM0ZtUW10UVNWQXRZbEJqTFVGbkdpSkJTRTR3UlRkSWNuY3RSSFZyTm00M1VFVm5VbGhNVTJwMlVEZzNSMk5UTjFWbjoyM2NkZjQyMg"
+        ],
+        "query_id": null,
+        "confidence": "Low",
+        "limitations": [
+          "Snippet mentions may miss skills in the full advertisement."
+        ]
+      },
+      "skills.Salesforce": {
+        "value": 1,
+        "unit": "snippet mentions",
+        "numerator": 1,
+        "denominator": 2,
+        "observations": 2,
+        "posting_ids": [
+          "jsearch:czljQ2VicGZqRXV1Y3BZTEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXamhYWlc5RmNVRklSalJHTmxKaFMyUnZSaTFZZFV0WU5YTXpWbU5UYjFoWlZYZHJTWGwwV1ZjMWIwdHdWVGhpYjFRM1gyNUhYMDB5VkhCMmMzbzRiMGhRUVhKUWFIUkxWMmRxU1hCU2JqVkdWV3h0WkRoNmEwMVZhR1pXUlZkVlJtNHdZMEZCYjFCVFVVeENhMDltVTJkUFRIaFRVR3hUVFcwMlExOXNNVlJwZEd4ak5YSVNGM1ZoYjJWaE9WYzRUM0ZtUW10UVNWQXRZbEJqTFVGbkdpSkJTRTR3UlRkRk15MU9WVXhVUkVaeU1UZDVXWGhZZWtkRFZsRk1UMXBHVm10bjozNWFiZjc1NQ"
+        ],
+        "query_id": null,
+        "confidence": "Low",
+        "limitations": [
+          "Snippet mentions may miss skills in the full advertisement."
+        ]
+      }
+    },
+    "limitations": [
+      "Provider sample is not representative of the full job market."
+    ]
+  },
+  "run_notes": [
+    "Fetched 10 unique postings; filtered 0, analysed 3.",
+    "Description length and completeness vary by provider; skill absence is unknown.",
+    "Sample confidence is not market representativeness.",
+    "Top employer shares use identifiable relevant postings as the denominator.",
+    "Source mode: live multi-provider.",
+    "Primary query: Customer Success Manager in New York, us, last 30 days.",
+    "Query primary: Customer Success Manager, provider jsearch, 30 days, page 1, provider count None, fetched 10, status ok, retrieved 2026-12-13T14:24:59.731496+00:00.",
+    "Measured stage seconds before report persistence: analysis_write=1.11, analytics=0.00, evidence_write=1.18, intent_model=0.88, intent_validation_and_write=0.26, normalization_and_deduplication=0.00, parallel_extraction_worker_sum=61.55, planning_and_plan_write=0.22, provider_request_sum=20.46, retrieval_model=0.50.",
+    "Semantic expansions: 0.",
+    "Questions: What location or country is this role for?; Is there a required seniority level? Answer: New York, United States. No required seniority.",
+    "Model narrative failed validation; deterministic wording used."
+  ]
+}
